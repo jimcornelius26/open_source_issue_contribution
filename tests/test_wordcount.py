@@ -20,6 +20,12 @@ def test_count_lines_trailing_newline():
     assert count_lines("a\nb\n") == 2
 
 
+def test_count_lines_windows_line_endingd():
+    assert count_lines("a\r\nb") == 2
+    assert count_lines("a\r\nb\r\n") == 2
+    assert count_lines("a\nb\r\nc") == 3
+
+
 def test_count_lines_empty():
     assert count_lines("") == 0
 
